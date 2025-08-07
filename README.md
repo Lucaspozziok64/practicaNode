@@ -1,6 +1,6 @@
-🚀 Primeros Pasos con ![Node.js](https://img.shields.io/badge/-Node.js-339933?logo=node.js&logoColor=white&style=flat) - Práctica de Backend
-- 
-- Este repositorio contiene mis primeros ejercicios y prácticas con Node.js, donde exploro los conceptos fundamentales del entorno de ejecución de JavaScript del lado del servidor.
+🚀  Mis Primeros Pasos con ![Node.js](https://img.shields.io/badge/-Node.js-339933?logo=node.js&logoColor=white&style=flat)
+-
+ Este repositorio contiene mis primeros ejercicios y prácticas con Node.js, donde exploro los conceptos fundamentales del entorno de ejecución de JavaScript del lado del servidor.
 
 ###
 📌 Descripción
